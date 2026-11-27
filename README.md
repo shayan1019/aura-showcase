@@ -1,5 +1,13 @@
 # AURA — Local AI Agent Terminal (Sanitized Engineering Showcase)
 
+**Local-first AI coding agent · llama.cpp / GGUF · Terminal UI · Permission-gated tools**
+
+[Architecture](#architecture) · [Engineering contribution](#engineering-contribution) · [Related open-source project: EOS](https://github.com/shayan1019/engineering-os) · [Engineering portfolio](https://github.com/shayan1019)
+
+Explore a local coding-agent architecture with Ask / Plan / Build modes, persistent sessions and a local inference daemon. Documentation showcase only; private source and model weights are not available here.
+
+![AURA](assets/aura-hero.png)
+
 > A private local-first coding-agent terminal presented as a public, architecture-first engineering case study.
 
 AURA is a terminal-based coding agent that runs entirely against a local LLM (llama.cpp/GGUF) rather than a cloud API. This showcase demonstrates the agent-architecture, tool-orchestration, and runtime engineering behind it, without publishing the actual source implementation, prompts, or session data.
@@ -40,13 +48,15 @@ The private project validates agent-core behavior, daemon start/stop lifecycle, 
 
 ## Visual overview
 
-![AURA](assets/aura-hero.png)
-
 ![AURA architecture](assets/aura-architecture.png)
 
 ## Demo
 
 No screenshots are included yet — this section is reserved for a future terminal-session recording or screenshot once one is captured and reviewed for anything session/path-specific before publishing.
+
+## Explore and give feedback
+
+This is a public engineering showcase, not an installable product. If you find the architecture useful, consider starring the repository. Questions and non-sensitive feedback are welcome through [GitHub Issues](https://github.com/shayan1019/aura-showcase/issues). Please do not request or post private operational data.
 
 ## License
 
